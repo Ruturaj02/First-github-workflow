@@ -1,0 +1,16 @@
+name: Raj
+
+on:
+  push:
+    branches: [ main ]
+
+
+jobs:
+  demo:
+     runs-on: ubuntu-latest
+
+
+     steps:
+       - name: Gretings
+         run: echo "Hello from Apun"
+     
